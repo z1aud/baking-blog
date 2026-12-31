@@ -1,3 +1,4 @@
+
 export default function FeaturedRecipes() {
   return (
     <section className="featured-recipes">
@@ -10,37 +11,42 @@ export default function FeaturedRecipes() {
 
       <div className="recipe-grid">
 
+        {/* CHOCOLATE CHIP COOKIES */}
         <div className="recipe-card">
-          <img src="/cake.jpg" alt="Raspberry cake" />
+          <img src="/cookie.jpeg" alt="Classic chocolate chip cookies" />
 
           <div className="recipe-info">
-            <p className="recipe-category">CAKES & CUPCAKES</p>
-            <h3>Raspberry Dream Cake</h3>
-            <p>A soft, delicate cake with sweet raspberries.</p>
-            <a href="/recipes/raspberry-cake">View Recipe →</a>
+            <p className="recipe-category">COOKIES & BISCUITS</p>
+            <h3>Classic Chocolate Chip Cookies</h3>
+            <p>Chewy centers, golden edges, and plenty of chocolate.</p>
+            <a href="/recipes/choco-chip-cookie">View Recipe →</a>
           </div>
         </div>
+
+        {/* CRANBERRY ORANGE MUFFINS */}
         <div className="recipe-card">
-  <img src="/cookies.jpg" alt="Freshly baked cookies" />
+          <img src="/bbmuffin.jpeg" alt="Cranberry orange muffins" />
 
-  <div className="recipe-info">
-    <p className="recipe-category">COOKIES</p>
-    <h3>Classic Butter Cookies</h3>
-    <p>Simple, buttery, and perfect with a cup of tea.</p>
-    <a href="/recipes/butter-cookies">View Recipe →</a>
-  </div>
-</div>
+          <div className="recipe-info">
+            <p className="recipe-category">MUFFINS</p>
+            <h3>Cranberry Orange Muffins</h3>
+            <p>A lovely balance of tart cranberries and citrus sweetness.</p>
+            <a href="/recipes/cranberry-orange-muffins">View Recipe →</a>
+          </div>
+        </div>
 
-<div className="recipe-card">
-  <img src="/tart.jpg" alt="Fresh fruit tart" />
+        {/* BANANA PANCAKES */}
+        <div className="recipe-card">
+          <img src="/abpancake.jpeg" alt="Almond flour banana pancakes" />
 
-  <div className="recipe-info">
-    <p className="recipe-category">TARTS & PIES</p>
-    <h3>Summer Berry Tart</h3>
-    <p>A lovely combination of fresh berries and cream.</p>
-    <a href="/recipes/berry-tart">View Recipe →</a>
-  </div>
-</div>
+          <div className="recipe-info">
+            <p className="recipe-category">PANCAKES & BREAKFAST</p>
+            <h3>Almond Flour Banana Pancakes</h3>
+            <p>Soft, hearty pancakes naturally sweetened with banana and honey.</p>
+            <a href="/recipes/almond-flour-banana-pancakes">View Recipe →</a>
+          </div>
+        </div>
+
       </div>
     </section>
   );

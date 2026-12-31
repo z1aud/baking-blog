@@ -13,7 +13,7 @@ export default function Navigation() {
         </div>
 
         <p className="nav-tagline">
-          A little sweetness, a little inspiration.
+          share my love of baking and sweets
         </p>
 
       </div>

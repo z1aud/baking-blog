@@ -1350,3 +1350,278 @@ nav {
 .back-to-recipes:hover {
   color: #B17D70;
 }
+
+
+/* =================================
+   ABOUT PAGE - EDITORIAL DESIGN
+================================= */
+
+.about-page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+/* Main editorial frame */
+
+.about-intro {
+  position: relative;
+  max-width: 1200px;
+  margin: 45px auto 80px;
+  padding: 75px 90px 100px;
+  text-align: center;
+  background: var(--offwhite);
+  border: 1px solid rgba(120, 96, 82, 0.35);
+  outline: 1px solid rgba(120, 96, 82, 0.2);
+  outline-offset: 8px;
+}
+
+/* Decorative flourishes */
+
+.about-intro::before,
+.about-intro::after {
+  content: "✧  ·  ❀  ·  ✧";
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  letter-spacing: 8px;
+  color: var(--peach);
+}
+
+.about-intro::before {
+  margin-bottom: 35px;
+}
+
+.about-intro::after {
+  margin-top: 65px;
+}
+
+/* Eyebrow */
+
+.about-eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--cocoa);
+  margin-bottom: 15px;
+}
+
+/* Main heading */
+
+.about-intro h1 {
+  font-family: 'Ballet', cursive;
+  font-size: clamp(76px, 10vw, 120px);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--chocolate);
+  margin: 0 0 45px;
+}
+
+/* Introduction text */
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+  border-top: 1px solid rgba(120, 96, 82, 0.3);
+  border-bottom: 1px solid rgba(120, 96, 82, 0.3);
+  padding: 35px 15px;
+}
+
+.about-content h2 {
+  font-family: 'Allura', cursive;
+  font-size: 52px;
+  font-weight: 400;
+  color: var(--deep-cocoa);
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.9;
+  color: var(--foreground);
+  text-align: justify;
+}
+
+/* Oversized first letter */
+
+.about-content p::first-letter {
+  float: left;
+  font-family: 'Ballet', cursive;
+  font-size: 76px;
+  line-height: 0.8;
+  padding: 9px 10px 0 0;
+  color: var(--chocolate);
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+  .about-intro {
+    margin: 25px 20px 55px;
+    padding: 50px 25px 65px;
+  }
+
+  .about-intro h1 {
+    font-size: 76px;
+  }
+
+  .about-content {
+    padding: 25px 5px;
+  }
+
+  .about-content p {
+    font-size: 18px;
+    text-align: left;
+  }
+}
+.about-eyebrow {
+  position: relative;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.about-intro h1 {
+  position: relative;
+  display: block;
+  line-height: 1.2;
+  margin-top: 10px;
+  margin-bottom: 55px;
+}
+
+/* ABOUT GALLERY - MAGAZINE LAYOUT */
+
+.about-gallery {
+  max-width: 1100px;
+  margin: 25px auto 90px;
+  padding: 20px 45px;
+  display: grid;
+  grid-template-columns: 0.75fr 2fr;
+  align-items: center;
+  gap: 45px;
+}
+
+/* Side note */
+
+.gallery-side-note {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.side-flourish {
+  display: block;
+  font-size: 25px;
+  color: var(--peach);
+  margin: 15px 0;
+}
+
+.side-eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  line-height: 1.8;
+  color: var(--cocoa);
+}
+
+.gallery-side-note h2 {
+  font-family: 'Ballet', cursive;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--chocolate);
+  margin: 20px 0;
+}
+
+.side-description {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--foreground);
+}
+
+/* Photo arrangement */
+
+.about-collage {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  align-items: start;
+  gap: 22px;
+}
+
+.collage-one {
+  margin-top: 35px;
+}
+
+.collage-two {
+  margin-top: 0;
+}
+
+.collage-three {
+  margin-top: 55px;
+}
+
+.collage-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  padding: 8px;
+  background: var(--offwhite);
+  border: 1px solid rgba(120, 96, 82, 0.3);
+  box-shadow: 3px 6px 15px rgba(73, 51, 41, 0.10);
+}
+
+.collage-item p {
+  font-family: 'Allura', cursive;
+  font-size: 23px;
+  color: var(--deep-cocoa);
+  margin-top: 12px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .about-gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 20px auto 60px;
+    padding: 15px 25px;
+  }
+
+  .gallery-side-note {
+    padding: 10px;
+  }
+
+  .gallery-side-note h2 {
+    font-size: 44px;
+  }
+
+  .about-collage {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .collage-item img {
+    height: 190px;
+  }
+
+  .collage-three {
+    margin-top: 0;
+  }
+}
+/* TIGHTER INTRO TO PHOTO TRANSITION */
+
+.about-intro {
+  padding-bottom: 35px;
+  margin-bottom: 20px;
+}
+
+.about-intro::after {
+  margin-top: 30px;
+  margin-bottom: 0;
+  font-size: 27px;
+  letter-spacing: 10px;
+}
+
+.about-gallery {
+  margin-top: 0;
+  padding-top: 15px;
+}
